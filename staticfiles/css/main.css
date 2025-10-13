@@ -1,0 +1,17 @@
+.card {
+  height: 100%;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.card img {
+  height: 150px; /* Set fixed image height */
+  object-fit: cover; /* Ensures image fills area without distortion */
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
